@@ -1,0 +1,2 @@
+# ModernScan v3.0 hanya memakai library standar Python 3.9+ (nol dependensi pip).
+# Tool eksternal opsional dipasang lewat: ./install_tools.sh
