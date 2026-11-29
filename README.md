@@ -8,7 +8,7 @@ audit source code, dan gerbang CI/CD. Setiap temuan disertai **saran perbaikan**
 > Gunakan hanya pada sistem milik sendiri atau dengan izin tertulis. Baca [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md).
 > Modul intrusif hanya berjalan bila Anda menambahkan `--authorized`.
 
-Dikembangkan dari ModernScan v2.0 karya Maulana Dwi Febrian Arajak.
+Dikembangkan dari ModernScan v2.0 karya Maulana Dwi Febrian Arajak(MIT).
 
 ## Mulai cepat
 
